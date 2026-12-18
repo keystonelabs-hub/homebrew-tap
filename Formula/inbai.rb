@@ -4,26 +4,26 @@
 class Inbai < Formula
   desc "Agent-native email control plane CLI and server"
   homepage "https://github.com/Impakta-io/inbai"
-  version "0.1.0-alpha.7"
+  version "0.1.0-alpha.8"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.7/inbai_0.1.0-alpha.7_darwin_arm64.tar.gz"
-      sha256 "23b46c435ba4373dac016c3146bb29ca6574b279282d42bb5ab3a34241885ab8"
+      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.8/inbai_0.1.0-alpha.8_darwin_arm64.tar.gz"
+      sha256 "4b9457d4cd094e8097275ef929672108b2fae6e7d1fb0f8f173acaa8144c2aa7"
     else
-      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.7/inbai_0.1.0-alpha.7_darwin_amd64.tar.gz"
-      sha256 "d54195d16281c4d5bd1de7b460b91b5b2867842e69684c77907a51e9c70fb057"
+      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.8/inbai_0.1.0-alpha.8_darwin_amd64.tar.gz"
+      sha256 "726278c6d99a3eaaffd8334bf68ebe9584f44882700d8667a954c56c39a3c4e7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.7/inbai_0.1.0-alpha.7_linux_arm64.tar.gz"
-      sha256 "f0d98aae415c808439dbc1815200f52d5ba4e4b0f705e8f82d628a025953a0cf"
+      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.8/inbai_0.1.0-alpha.8_linux_arm64.tar.gz"
+      sha256 "aec9e26eb8ab655f10fe901b8585b2936336ea91b8ee3e0e5000cdb78a970426"
     else
-      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.7/inbai_0.1.0-alpha.7_linux_amd64.tar.gz"
-      sha256 "59a08a948a1ff1e5af46735e1034253914d6449682119f70cc1458bcf0ddb0ee"
+      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.8/inbai_0.1.0-alpha.8_linux_amd64.tar.gz"
+      sha256 "ad799cf9a06166b76d4e5f3405bc4e4eb2fb2abe1bf8a22129c941b9675574ed"
     end
   end
 

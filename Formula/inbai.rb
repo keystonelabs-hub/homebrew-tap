@@ -3,27 +3,27 @@
 
 class Inbai < Formula
   desc "Agent-native email control plane CLI and server"
-  homepage "https://github.com/Impakta-io/inbai"
-  version "0.1.0-alpha.8"
+  homepage "https://github.com/keystonelabs-hub/inbai"
+  version "0.1.0-beta.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.8/inbai_0.1.0-alpha.8_darwin_arm64.tar.gz"
-      sha256 "4b9457d4cd094e8097275ef929672108b2fae6e7d1fb0f8f173acaa8144c2aa7"
+      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.1/inbai_0.1.0-beta.1_darwin_arm64.tar.gz"
+      sha256 "b9cd73c2878de77e1046caf46497f0b25fb69a42f1a769f3131102e7e04ce281"
     else
-      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.8/inbai_0.1.0-alpha.8_darwin_amd64.tar.gz"
-      sha256 "726278c6d99a3eaaffd8334bf68ebe9584f44882700d8667a954c56c39a3c4e7"
+      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.1/inbai_0.1.0-beta.1_darwin_amd64.tar.gz"
+      sha256 "993476f63020add0d2d81639ac117f01ade7c42625fef62ab7d6ad1e3126eca8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.8/inbai_0.1.0-alpha.8_linux_arm64.tar.gz"
-      sha256 "aec9e26eb8ab655f10fe901b8585b2936336ea91b8ee3e0e5000cdb78a970426"
+      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.1/inbai_0.1.0-beta.1_linux_arm64.tar.gz"
+      sha256 "2bba3d752956baa8c575b03a9558de53981c3753125412a9df6849bb021bec13"
     else
-      url "https://github.com/Impakta-io/inbai/releases/download/v0.1.0-alpha.8/inbai_0.1.0-alpha.8_linux_amd64.tar.gz"
-      sha256 "ad799cf9a06166b76d4e5f3405bc4e4eb2fb2abe1bf8a22129c941b9675574ed"
+      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.1/inbai_0.1.0-beta.1_linux_amd64.tar.gz"
+      sha256 "015c9f1c975dfd8d0f7775eaeaed3156e261e339ad388e98444d43da0b9a2326"
     end
   end
 

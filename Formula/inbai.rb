@@ -4,26 +4,26 @@
 class Inbai < Formula
   desc "Agent-native email control plane CLI and server"
   homepage "https://github.com/keystonelabs-hub/inbai"
-  version "0.1.0-beta.6"
+  version "0.1.0-beta.7"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.6/inbai_0.1.0-beta.6_darwin_arm64.tar.gz"
-      sha256 "403871e99b0f9b8aeeea650f1080bf0d3a7d6aa26bf94956c28fd303741f4f11"
+      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.7/inbai_0.1.0-beta.7_darwin_arm64.tar.gz"
+      sha256 "24673d5d615f9fe9e4ad0c83e60e9cbf64746beb092536ce0292b35434363615"
     else
-      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.6/inbai_0.1.0-beta.6_darwin_amd64.tar.gz"
-      sha256 "11a79fa11f5ae545c2da80945edda38bc150fdbb4635dd214416ee76ebc34b06"
+      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.7/inbai_0.1.0-beta.7_darwin_amd64.tar.gz"
+      sha256 "55306252aa1f2ade430138ac580b6435c58ade4c90699cab9351953093cc6787"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.6/inbai_0.1.0-beta.6_linux_arm64.tar.gz"
-      sha256 "1a0f752553baf29cadc46033a68ba0bb3de454602ab93702380defd3aa51e9eb"
+      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.7/inbai_0.1.0-beta.7_linux_arm64.tar.gz"
+      sha256 "dbb66d8ca9b47950ecf60927fbe548c44e423a2c4228536e0ec2b16fe59a9eb9"
     else
-      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.6/inbai_0.1.0-beta.6_linux_amd64.tar.gz"
-      sha256 "a66f9d90c079e6a259c68ed03e2a6393251665f0a7c4996be8dceb59dfd3cb09"
+      url "https://github.com/keystonelabs-hub/inbai/releases/download/v0.1.0-beta.7/inbai_0.1.0-beta.7_linux_amd64.tar.gz"
+      sha256 "1d498c8a2620e4fe11c9a00a5a0d86944a4756fbfb0a7f48c47148656ce38c9b"
     end
   end
 
